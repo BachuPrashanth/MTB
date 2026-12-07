@@ -39,7 +39,7 @@ export const api = {
   list(endpoint: string, parentId?: number, search?: string) {
     return request<RecordData[]>(urlFor(endpoint, parentId, search));
   },
-   lookupGenes(search?: string) {
+  lookupGenes(search?: string) {
     return request<RecordData[]>(urlFor('lookups/genes', undefined, search));
   },
   lookupMutations(geneId?: number, gene?: string) {
